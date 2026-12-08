@@ -76,12 +76,6 @@ Everything profiled for Duolingo is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/duolingo/](https://apis.io/graphqls/duolingo/duolingo-graphql/)
-
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -96,17 +90,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.duolingo.com)
 - [Support](https://support.duolingo.com)
 - [Blog](https://blog.duolingo.com/rss/)
+- [Security](https://www.duolingo.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 5.1** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 6.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 49.1 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 2.4 |
 | Access clarity | 0.0 |
 
@@ -133,6 +128,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Education & Research
 
